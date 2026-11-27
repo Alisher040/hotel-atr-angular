@@ -1,1 +1,19 @@
+:root {
+  --color-ink: #292623;
+  --color-muted: #68615b;
+  --color-accent: #8d5b3e;
+  --color-paper: #ffffff;
+  --color-background: #f7f4ef;
+  --color-line: #e3d9ce;
+  --color-dark: #272520;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--color-ink); background: var(--color-background); font-family: Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+h1, h2, h3, p, figure { margin: 0; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 4px; }
+
 /* You can add global styles to this file, and also import other style files */

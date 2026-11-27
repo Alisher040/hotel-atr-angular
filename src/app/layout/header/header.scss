@@ -1,0 +1,11 @@
+:host { display: block; min-width: 0; }
+
+.header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding: 24px max(24px, calc((100% - 1112px) / 2)); background: var(--color-paper); border-bottom: 1px solid var(--color-line); }
+.header__brand { font-family: Georgia, serif; font-size: 28px; letter-spacing: 2px; text-decoration: none; white-space: nowrap; }
+.header__accent { color: var(--color-accent); }
+.header__navigation { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.header__link { font-size: 14px; text-decoration: none; }
+.header__link:hover { color: var(--color-accent); text-decoration: underline; }
+.header__contact { padding: 9px 16px; border: 1px solid var(--color-accent); color: var(--color-accent); font-size: 14px; text-decoration: none; }
+@media (max-width: 600px) { .header { padding: 20px 18px; } .header__navigation { width: 100%; order: 3; } }
+
