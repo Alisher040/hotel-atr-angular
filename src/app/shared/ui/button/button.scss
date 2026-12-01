@@ -1,0 +1,15 @@
+.button {
+    padding: var(--base-paddingY) var(--base-paddingX);
+    border: 1px solid var(--color-accent);
+    background: var(--color-accent);
+    color: white;
+
+    &--white {
+        background: white;
+        color: #000;
+    }
+
+    &--yellow {
+        background: yellow;
+    }
+}

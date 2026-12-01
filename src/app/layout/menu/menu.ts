@@ -1,9 +1,13 @@
 import { CommonModule } from '@angular/common';
 import { AfterContentChecked, AfterContentInit, AfterViewInit, Component, DoCheck, HostBinding, Input, OnChanges, OnInit, SimpleChanges, ViewEncapsulation } from '@angular/core';
 import { MenuItem } from '../types/menu';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [CommonModule],
+  imports: [
+    CommonModule,
+    RouterLink
+  ],
   selector: 'app-menu',
   styleUrl: './menu.scss',
   templateUrl: './menu.html',

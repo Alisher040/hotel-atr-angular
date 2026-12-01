@@ -30,8 +30,8 @@ export class Header implements AfterViewInit {
   }
 
   public menuItems: MenuItem[] = [
-    { label: 'Главная', href: 'index.html' },
-    { label: 'Номера', href: 'room-grid.html' },
+    { label: 'Главная', href: 'home' },
+    { label: 'Номера', href: 'rooms' },
     { label: 'Рядом', href: 'location.html' },
     { label: 'События', href: 'event.html' },
     { label: 'Команда', href: 'team.html' },

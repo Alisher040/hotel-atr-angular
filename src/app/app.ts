@@ -8,6 +8,7 @@ import { Hero } from './features/hero/hero';
 import { TruncatePipe } from './shared/pipes/truncate-pipe';
 import { UsercountPipe } from './shared/pipes/usercount-pipe';
 import { Highlight } from './shared/directives/highlight';
+import { BookingSearch } from './features/booking-search/booking-search';
 
 type User = {
   id: number;
@@ -25,7 +26,9 @@ type User = {
     DecimalPipe,
     TruncatePipe,
     UsercountPipe,
-    Highlight
+    Highlight,
+    BookingSearch,
+    RouterOutlet
 ],
   selector: 'app-root',
   styleUrl: './app.scss',

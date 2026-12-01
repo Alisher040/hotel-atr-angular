@@ -1,0 +1,9 @@
+<form class="booking-search" aria-label="Поиск свободных номеров">
+    <label class="booking-search__field">Заезд<input class="booking-search__input" type="date" name="arrival" value="2026-12-10"></label>
+    <label class="booking-search__field">Выезд<input class="booking-search__input" type="date" name="departure" value="2026-12-12"></label>
+    <label class="booking-search__field">Взрослые<select class="booking-search__input" name="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+    <label class="booking-search__field">Дети<select class="booking-search__input" name="children"><option selected>0</option><option>1</option><option>2</option></select></label>
+    <!-- <button class="booking-search__button" type="button">Проверить наличие</button> -->
+    <app-button (onClick)="onClickButton()" label="Проверить наличие"></app-button>
+    <p class="booking-search__note">Демонстрационная форма: поиск пока не выполняется.</p>
+</form>

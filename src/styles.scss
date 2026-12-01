@@ -6,6 +6,9 @@
   --color-background: #f7f4ef;
   --color-line: #e3d9ce;
   --color-dark: #272520;
+  --base-paddingY: 11px;
+  --base-paddingX: 18px;
+
 }
 * { box-sizing: border-box; }
 body { margin: 0; color: var(--color-ink); background: var(--color-background); font-family: Arial, sans-serif; font-size: 16px; line-height: 1.6; }

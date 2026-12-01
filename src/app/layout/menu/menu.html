@@ -1,5 +1,5 @@
 <nav class="header__navigation" aria-label="Основная навигация">
     @for (item of menuItems; track $index) {
-        <a class="header__link" [class.header__link--active]=""  [href]="item.href">{{ item.label }}</a>
+        <a class="header__link" [routerLink]="item.href" [class.header__link--active]="" >{{ item.label }}</a>
     }
  </nav>
