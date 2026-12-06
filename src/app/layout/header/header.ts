@@ -16,13 +16,11 @@ export class Header implements AfterViewInit {
   menu = viewChild('menu')
 
   constructor() {
-    console.log(this.menu())
 
   }
 
 
   ngAfterViewInit() {
-    console.log(this.menu())
   }
 
   ngAfterViewChecked() {

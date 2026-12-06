@@ -1,0 +1,10 @@
+<img class="room-card__image" [src]="imageLink()" alt="Интерьер Single Room" width="370" height="250">
+<div class="room-card__body">
+    <p class="room-card__category">HOTEL ATR · КОЛЛЕКЦИЯ НОМЕРОВ</p>
+    <h3 class="room-card__title">{{ title() }}</h3>
+    <p class="room-card__description">{{ description() }} </p>
+    <div class="room-card__bottom">
+        <p class="room-card__price"> {{ price() | kztToUsd: 456 }} $ / ночь </p>
+        <a class="room-card__link" routerLink="/rooms">Подробнее →</a>
+    </div>
+</div>

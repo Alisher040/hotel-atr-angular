@@ -12,5 +12,11 @@ export const routes: Routes = [
         loadComponent: () => {
             return import('./pages/rooms/rooms').then((m) => m.Rooms)
         }
+    },
+    {
+        path: 'team',
+        loadComponent: () => {
+            return import('./pages/team/team').then((m) => m.Team)
+        }
     }
 ];

@@ -4,7 +4,7 @@ import { RouterOutlet } from '@angular/router';
 import { Header } from './layout/header/header';
 import { DatePipe, DecimalPipe, NgTemplateOutlet, UpperCasePipe } from '@angular/common';
 import { Layout } from './core/components/layout/layout';
-import { Hero } from './features/hero/hero';
+import { Hero } from './pages/home/components/hero/hero';
 import { TruncatePipe } from './shared/pipes/truncate-pipe';
 import { UsercountPipe } from './shared/pipes/usercount-pipe';
 import { Highlight } from './shared/directives/highlight';

@@ -1,0 +1,6 @@
+:host { display: block; min-width: 0; }
+.about { max-width: 760px; margin: 0 auto; padding: 24px 0; text-align: center; }
+.about__eyebrow { color: var(--color-accent); font-size: 12px; letter-spacing: 3px; }
+.about__title { margin: 12px 0 20px; font-family: Georgia, serif; font-size: 34px; font-weight: 400; line-height: 1.25; }
+.about__text { color: var(--color-muted); }
+.about__link { display: inline-block; margin-top: 20px; color: var(--color-accent); text-underline-offset: 5px; }
