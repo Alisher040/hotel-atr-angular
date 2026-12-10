@@ -9,7 +9,7 @@ export class RoomService {
     httpClient = inject(HttpClient);
 
     getRooms(params?: HttpParams): Observable<Rooms[]> {
-
+        
         return this.httpClient.get<Rooms[]>('http://localhost:3000/rooms', {
             params
         })
