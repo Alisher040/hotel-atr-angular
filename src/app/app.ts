@@ -9,6 +9,7 @@ import { TruncatePipe } from './shared/pipes/truncate-pipe';
 import { UsercountPipe } from './shared/pipes/usercount-pipe';
 import { Highlight } from './shared/directives/highlight';
 import { BookingSearch } from './features/booking-search/booking-search';
+import { Toast } from './core/components/toast/toast';
 
 type User = {
   id: number;
@@ -28,7 +29,8 @@ type User = {
     UsercountPipe,
     Highlight,
     BookingSearch,
-    RouterOutlet
+    RouterOutlet,
+    Toast
 ],
   selector: 'app-root',
   styleUrl: './app.scss',

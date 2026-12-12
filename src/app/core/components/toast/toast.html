@@ -1,0 +1,25 @@
+<div 
+  class="toast-announcement" 
+  role="status" aria-atomic="true">
+  {{ messageService.message()?.type !== 'error' ? (messageService.message()?.title ?? '') + ' ' + (messageService.message()?.text ?? '') : '' }}
+</div>
+<div class="toast-announcement" 
+  role="alert" aria-atomic="true">
+  {{ messageService.message()?.type === 'error' ? messageService.message()?.title + ' ' + messageService.message()?.text : '' }}
+</div>
+
+@if (messageService.message(); as message) {
+  <section
+    class="toast"
+    [class.toast--error]="message.type === 'error'"
+    [class.toast--cancelled]="message.type === 'info'"
+    aria-labelledby="toast-title"
+    aria-describedby="toast-message"
+  >
+    <div class="toast__header">
+      <h2 class="toast__title" id="toast-title">{{ message.title }}</h2>
+      <button class="toast__close" type="button" (click)="messageService.close()" aria-label="Закрыть уведомление">×</button>
+    </div>
+    <p class="toast__message" id="toast-message">{{ message.text }}</p>
+  </section>
+}
