@@ -1,0 +1,28 @@
+<section class="auth" aria-labelledby="login-title">
+      <div class="auth__welcome">
+        <p class="admin-eyebrow">Hotel ATR · для сотрудников</p>
+        <h1 class="admin-title" id="login-title">Забота о гостях<br>начинается здесь</h1>
+        <p class="auth__description">Бронирования и информация об отеле — в личном кабинете администратора.</p>
+        <img class="auth__image" src="assets/images/room-large.jpg" alt="Светлый номер отеля">
+      </div>
+      <div class="auth__content">
+        <h2 class="auth__title">Вход в кабинет</h2>
+        <p class="admin-muted">Доступ к панели есть только у администраторов.</p>
+        <form [formGroup]="formGroup" (ngSubmit)="login()" class="auth__form" aria-label="Вход для сотрудников" aria-describedby="login-note">
+          <label class="auth__field" for="email">Электронная почта
+            <input formControlName="login" class="auth__input" id="email" type="email" autocomplete="username" placeholder="admin@hotel.example" required>
+          </label>
+          <label class="auth__field" for="password">Пароль
+            <input formControlName="password" class="auth__input" id="password" type="password" autocomplete="current-password" placeholder="Введите пароль" required>
+          </label>
+          <!-- В Angular: type="submit", (ngSubmit), валидация и сообщение об ошибке. -->
+          <button class="admin-button" type="submit">Войти</button>
+          <p class="admin-note" id="login-note">Учебный макет. Кнопка входа пока не выполняет авторизацию.</p>
+        </form>
+        <div class="auth__preview">
+          <p class="admin-muted">Просмотр экранов макета:</p>
+          <a class="admin-link" href="admin.html">Панель администратора →</a>
+          <a class="admin-link" href="access-denied.html">Экран «Доступ запрещён» →</a>
+        </div>
+      </div>
+    </section>

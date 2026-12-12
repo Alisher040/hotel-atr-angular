@@ -1,0 +1,15 @@
+<div class="admin-shell">
+  <header class="admin-shell__header">
+    <a class="admin-shell__brand" href="index.html" aria-label="Hotel ATR — главная">HOTEL <span>ATR</span></a>
+    <nav class="admin-shell__links" aria-label="Навигация административного раздела">
+      <span class="admin-status">Администратор · демо</span>
+      <a href="index.html">На сайт</a>
+      <!-- Angular: AuthService.logout(), очистка сессии и переход на /login. -->
+      <button class="admin-button admin-button--secondary" type="button" aria-describedby="admin-note">Выйти</button>
+    </nav>
+  </header>
+  <!-- КОНЕЦ КОМПОНЕНТА: ADMIN HEADER -->
+  <main class="admin-main">
+    <router-outlet></router-outlet>
+  </main>
+</div>
