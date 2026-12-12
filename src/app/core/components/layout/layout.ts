@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import { Header } from '../../../layout/header/header';
 import { RouterOutlet } from '@angular/router';
 import { Footer } from '../../../layout/footer/footer';
@@ -8,5 +8,6 @@ import { Footer } from '../../../layout/footer/footer';
   selector: 'app-layout',
   styleUrl: './layout.scss',
   templateUrl: './layout.html',
+  encapsulation: ViewEncapsulation.None
 })
 export class Layout {}

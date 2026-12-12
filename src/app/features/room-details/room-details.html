@@ -1,0 +1,53 @@
+<h1 class="layout__heading">{{ roomDetails()?.title }}</h1>
+@let image = roomDetails()?.image;
+<div class="layout__columns">
+    <div class="layout__content">
+        <article class="room-details">
+            <img class="room-details__image"  [src]="image.large" alt="Двухместный номер Deluxe"
+                width="800" height="500">
+            <div class="room-details__photos">
+                <img class="room-details__thumbnail" [src]="image.first"  alt="Интерьер номера" width="370"
+                    height="250">
+                <img class="room-details__thumbnail" [src]="image.second"  alt="Другой вариант обстановки"
+                    width="370" height="250">
+            </div>
+            <h2 class="room-details__title">Описание номера</h2>
+            <p class="room-details__text"> {{ roomDetails()?.description }} </p>
+            <h2 class="room-details__title">Удобства</h2>
+            <ul class="room-details__facilities">
+                @for (comfort of roomDetails().comforts; track $index) {
+                    <li> {{ comfort }}</li>
+                }
+            </ul>
+        </article>
+
+    </div>
+    <div class="layout__aside">
+        <aside class="sidebar" aria-labelledby="reservation-title">
+            <p class="sidebar__eyebrow">ВАШЕ ПУТЕШЕСТВИЕ</p>
+            <h2 class="sidebar__title" id="reservation-title">Бронирование</h2>
+            <p class="sidebar__price">{{ roomDetails()?.price }} <span class="sidebar__unit">/ ночь</span></p>
+            <form class="sidebar__form" aria-label="Бронирование номера">
+                <label class="sidebar__field">Заезд<input class="sidebar__input" type="date" name="arrival"
+                        value="2026-12-10"></label>
+                <label class="sidebar__field">Выезд<input class="sidebar__input" type="date" name="departure"
+                        value="2026-12-12"></label>
+                <label class="sidebar__field">Взрослые<select class="sidebar__input" name="adults">
+                        <option>1</option>
+                        <option selected>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                    </select></label>
+                <label class="sidebar__field">Дети<select class="sidebar__input" name="children">
+                        <option selected>0</option>
+                        <option>1</option>
+                        <option>2</option>
+                    </select></label>
+                <button class="sidebar__button" type="button" popovertarget="toast-booked">Забронировать</button>
+                <p class="sidebar__note">Учебная форма. Бронирование не отправляется.</p>
+            </form>
+            <a class="sidebar__link" href="contact.html">Помощь с выбором номера</a>
+        </aside>
+
+    </div>
+</div>

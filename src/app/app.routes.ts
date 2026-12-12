@@ -26,6 +26,12 @@ export const routes: Routes = [
                 }
             },
             {
+                path: 'room-details/:id',
+                loadComponent: () => {
+                    return import('./features/room-details/room-details').then((m) => m.RoomDetails)
+                }
+            },
+            {
                 path: 'location',
                 loadComponent: () => {
                     return import('./pages/local/local').then((m) => m.Local)
