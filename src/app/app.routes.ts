@@ -26,6 +26,27 @@ export const routes: Routes = [
                 }
             },
             {
+                path: 'location',
+                loadComponent: () => {
+                    return import('./pages/local/local').then((m) => m.Local)
+                },
+                canActivate: [authGuard]
+            },
+             {
+                path: 'contacts',
+                loadComponent: () => {
+                    return import('./pages/contacts/contacts').then((m) => m.Contacts)
+                },
+                canActivate: [authGuard]
+            },
+            {
+                path: 'events',
+                loadComponent: () => {
+                    return import('./pages/events/events').then((m) => m.Events)
+                },
+                canActivate: [authGuard]
+            },
+            {
                 path: 'team',
                 loadComponent: () => {
                     return import('./pages/team/team').then((m) => m.Team)

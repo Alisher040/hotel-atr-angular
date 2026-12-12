@@ -1,0 +1,9 @@
+:host { display: block; min-width: 0; }
+.footer__identity { min-width: 0; }
+
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding: 40px max(24px, calc((100% - 1112px) / 2)); background: var(--color-dark); color: #f7f4ef; }
+.footer__brand { font-family: Georgia, serif; font-size: 26px; letter-spacing: 2px; }
+.footer__text, .footer__note { font-size: 14px; color: #d5cec5; }
+.footer__navigation { display: flex; flex-wrap: wrap; gap: 20px; }
+.footer__link { text-underline-offset: 4px; }
+

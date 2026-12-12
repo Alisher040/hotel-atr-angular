@@ -31,9 +31,9 @@ export class Header implements AfterViewInit {
     { label: 'Главная', href: 'home' },
     { label: 'Номера', href: 'rooms' },
     { label: 'Рядом', href: 'location' },
-    { label: 'События', href: 'event' },
+    { label: 'События', href: 'events' },
     { label: 'Команда', href: 'team' },
-    { label: 'Контакты', href: 'contact' }
+    { label: 'Контакты', href: 'contacts' }
   ]
 
   addMenuItem() {
