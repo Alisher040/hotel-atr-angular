@@ -17,6 +17,7 @@ import { KztToUsdPipe } from '../../../../shared/pipes/kzt-to-usd-pipe';
 })
 export class RoomCard {
 
+  id = input.required<number>();
   description = input.required<string>();
   price = input.required<number>();
   title = input.required<string>();

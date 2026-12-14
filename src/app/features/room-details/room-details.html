@@ -23,31 +23,29 @@
 
     </div>
     <div class="layout__aside">
-        <aside class="sidebar" aria-labelledby="reservation-title">
+        <app-sidebar> 
             <p class="sidebar__eyebrow">ВАШЕ ПУТЕШЕСТВИЕ</p>
-            <h2 class="sidebar__title" id="reservation-title">Бронирование</h2>
-            <p class="sidebar__price">{{ roomDetails()?.price }} <span class="sidebar__unit">/ ночь</span></p>
-            <form class="sidebar__form" aria-label="Бронирование номера">
-                <label class="sidebar__field">Заезд<input class="sidebar__input" type="date" name="arrival"
-                        value="2026-12-10"></label>
-                <label class="sidebar__field">Выезд<input class="sidebar__input" type="date" name="departure"
-                        value="2026-12-12"></label>
-                <label class="sidebar__field">Взрослые<select class="sidebar__input" name="adults">
-                        <option>1</option>
-                        <option selected>2</option>
-                        <option>3</option>
-                        <option>4</option>
-                    </select></label>
-                <label class="sidebar__field">Дети<select class="sidebar__input" name="children">
-                        <option selected>0</option>
-                        <option>1</option>
-                        <option>2</option>
-                    </select></label>
-                <button class="sidebar__button" type="button" popovertarget="toast-booked">Забронировать</button>
-                <p class="sidebar__note">Учебная форма. Бронирование не отправляется.</p>
-            </form>
-            <a class="sidebar__link" href="contact.html">Помощь с выбором номера</a>
-        </aside>
+                <h2 class="sidebar__title" id="reservation-title">Бронирование</h2>
+                <p class="sidebar__price">{{ roomDetails()?.price }} <span class="sidebar__unit">/ ночь</span></p>
+                <form [formGroup]="bookingFormGroup" (ngSubmit)="booking()" class="sidebar__form" aria-label="Бронирование номера">
+                    <label class="sidebar__field" >Заезд<input formControlName="checkIn" class="sidebar__input" type="date" name="arrival"
+                            value="2026-12-10"></label>
+                    <label class="sidebar__field">Выезд<input  formControlName="checkOut" class="sidebar__input" type="date" name="departure"
+                            value="2026-12-12"></label>
+                    <label class="sidebar__field">Взрослые<select class="sidebar__input" name="adults">
+                            <option>1</option>
+                            <option selected>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                        </select></label>
+                    <label class="sidebar__field" >Имя<input formControlName="guestName" class="sidebar__input" type="text" name="arrival"
+                            value="2026-12-10"></label>
+                    <button class="sidebar__button" type="submit" popovertarget="toast-booked">Забронировать</button>
+                    <p class="sidebar__note">Учебная форма. Бронирование не отправляется.</p>
+                </form>
+                <a class="sidebar__link" href="contact.html">Помощь с выбором номера</a>    
+        </app-sidebar>
+       
 
     </div>
 </div>

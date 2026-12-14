@@ -10,4 +10,8 @@ export class RoomDetailsService {
     roomDetails(id: string) {
         return this.http.get<RoomDetailsInfo>('http://localhost:3000/rooms-details/' + id)
     }
+
+    booking(params: any) {
+        return this.http.post('http://localhost:3000/bookings/', params);
+    }
 }

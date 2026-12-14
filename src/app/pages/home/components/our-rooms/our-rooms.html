@@ -7,6 +7,7 @@
     
     @for (room of rooms(); track room.id) {
         <app-room-card
+            [id]="room.id"
             [title]="room.title"
             [description]="room.description"
             [imageLink]="room.link"

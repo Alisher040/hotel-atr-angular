@@ -2,6 +2,9 @@ import { Component, inject, OnInit, signal } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { RoomDetailsService } from './data-access/room-details-service';
 import { concatMap } from 'rxjs';
+import { Sidebar } from '../../shared/ui/sidebar/sidebar';
+import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
+import { MessageService, ToastMessage } from '../../core/message-service';
 
 interface Image {
   large: string;
@@ -19,7 +22,7 @@ export interface RoomDetailsInfo {
 }
 
 @Component({
-  imports: [],
+  imports: [Sidebar, ReactiveFormsModule],
   selector: 'app-room-details',
   styleUrl: './room-details.scss',
   templateUrl: './room-details.html',
@@ -31,6 +34,20 @@ export class RoomDetails implements OnInit {
   private route = inject(ActivatedRoute);
   private roomId: string = '';
   private roomDetailsService = inject(RoomDetailsService);
+  private messageService = inject(MessageService);
+
+
+  bookingFormGroup = new FormGroup(
+    {
+      bookingNumber: new FormControl(),
+      guestName: new FormControl(),
+      checkIn: new FormControl(),
+      checkOut: new FormControl(),
+      status: new FormControl('pending'),
+    }
+  );
+
+  
   
 
   ngOnInit(): void {
@@ -47,6 +64,23 @@ export class RoomDetails implements OnInit {
       .subscribe((roomDetails: RoomDetailsInfo) => {
         this.roomDetails.set(roomDetails)
       })
+  }
+
+  booking() {
+    const params = {
+      ...this.bookingFormGroup.value,
+      roomId: this.roomId
+    }
+
+    this.roomDetailsService.booking(params).subscribe(() => {
+      const message: ToastMessage = {
+        text: 'Успешно забронировали',
+        type: 'success',
+        title: 'Room details'
+      }
+      this.messageService.show(message, 7000)
+    })
+    
   }
 
 

@@ -5,6 +5,6 @@
     <p class="room-card__description">{{ description() }} </p>
     <div class="room-card__bottom">
         <p class="room-card__price"> {{ price() | kztToUsd: 456 }} $ / ночь </p>
-        <a class="room-card__link" routerLink="/rooms">Подробнее →</a>
+        <a class="room-card__link" [routerLink]="'/layout/room-details/' + id()">Подробнее →</a>
     </div>
 </div>
